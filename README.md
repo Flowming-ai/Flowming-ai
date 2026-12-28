@@ -4,7 +4,8 @@ I am a PhD student in Computer Science at Khalifa University, Abu Dhabi, advised
 
 Before my PhD, I was an AI engineer at [Axera](https://www.axera-tech.com/), an edge AI chip company.
 
-**Homepage and publications:** [flowming-ai.github.io](https://flowming-ai.github.io/)
+**Homepage:** [flowming-ai.github.io](https://flowming-ai.github.io/)<br>
+**Publications:** [Google Scholar](https://scholar.google.com/citations?user=NfCtTsQAAAAJ&hl=en)
 
 **Code and data from papers I co-authored**
 
